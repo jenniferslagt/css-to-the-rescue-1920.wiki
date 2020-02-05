@@ -1,4 +1,4 @@
-## The idea
+## The concept
 
 ## Sketching
 
