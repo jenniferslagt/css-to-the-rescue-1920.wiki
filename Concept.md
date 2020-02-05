@@ -1,5 +1,5 @@
 ## The concept
-Do you know Riverdale? It's one of my favourite series on Netflix. In Riverdale, there's a restaurant called Pop's. Pop's has its own style: it's very retro and it gots some nice neon lights. The idea is to make a beautiful and interactive menu for Pop's.
+Do you know Riverdale? It's one of my favourite series on Netflix. In Riverdale, there's a restaurant called Pop's Chock' Lit Shoppe. Pop's has its own style: it's very retro and it gots some nice neon lights. It's  The idea is to make a beautiful and interactive menu for Pop's. 
 
 ## Sketching
 
