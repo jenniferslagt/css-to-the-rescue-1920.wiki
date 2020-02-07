@@ -1,0 +1,11 @@
+## Wednesday 5/2
+So today we had an introduction about Cascading Style Sheets (CSS). What can you make with CSS? It's not only about presentation. It's also about interaction like animations and transitions. I am going to make a restaurant menu for Pop's Chock'lit Shoppe (also know as Pop's). I made a wiki page named "Concept" in which I explain more about this. After making some sketches, I presented this and I received a lot of positive feedback. Then I decided to start coding. I made my first animation: a milkshake which is getting empty. I found out that you can make shapes by only using CSS on a div element. So the edges of the milkshake are borders (the glass). The background (the milkshake itself) is actually an animation. In this way, it's moving to the bottom so the milkshake is getting drunk.
+
+## Thursday 6/2
+I have read an article about "Progressive Enhancement" for the weekly geek. Progressive Enhancement (PE) is a methodology for developing web applications. It emphasizes core web page content first. It's gives you a basic user experience and it's accessible for all the users. So it works on all the devices and browsers.
+
+In the morning we started with some presentations about the weekly geeks articles. Then I started with coding again. After my milkshake, I decided to make a neon logo of Pop's in Illustrator CC as a SVG-file. There were a lot of elements in this SVG with many classes. I tried to put some CSS on this elements, but I had some struggles unfortunately. For example, you can't use the same CSS properties on a circle element and a text element. 
+But after all this details, I found out to make a flickering logo! 
+
+## Friday 7/2
+Friday is all about feedback, fixing issues and working on your application. I've got some feedback and made my repository up to date. 
