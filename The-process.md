@@ -9,3 +9,10 @@ But after all this details, I found out to make a flickering logo!
 
 ## Friday 7/2
 Friday is all about feedback, fixing issues and working on your application. I've got some feedback and made my repository up to date. 
+
+## Wednesday 12/7
+I made (literally) a menu for the restaurant with some cool neon icons. I also added a background with a filter (blur) so the focus is more on the content. I had some struggles with the positions on my page. Fixing the layers with `z-index` didn't work, so I used `position:fixed;` so that the objects are always on the same page without any gaps. I also found out that you can use `overflow:hidden` to delete the scrollbar. My next goal is to add some crazy animations (or transitions). 
+
+For example: if you hover on the hamburger a lot of other hamburgers are smashing all over the screen. So if you hover on a element it's affects another element. It sounds easy, but I found out that this is only possible when you have parent and child elements.
+
+## Thursday 13/7
