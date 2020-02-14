@@ -17,9 +17,9 @@ I ask some help and we found out that if you delete all the `mix-blend-mode`, th
 
 But when I refresh the page, it becomes black again.. So I decided the delete the `mix-blend-code` again in my code, but nothing happens. Then I selected the class of the little circles (class="cls-2") and added a color to the stroke:
 
-.cls-2 {
- stroke: orange;
-} 
+`.cls-2 {`
+ `stroke: orange;`
+`} `
 
 I asked Vasilis and we finally found a solution:
 **Every SVG has a svg element and a lot of classes. Unfortunately these SVG and class elements are not unique.. So actually they have the same classes. Because of this it can be very confusing which class is a part of which SVG. So I had to delete the style element from the code and I have to add the CSS manually (for every unique class).**
