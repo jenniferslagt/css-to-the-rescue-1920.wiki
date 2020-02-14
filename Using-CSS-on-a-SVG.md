@@ -10,11 +10,11 @@ What if I just write "Pop's Chock'lit Shoppe OPEN 24 HRS" in my HTML file and gi
 
 ## Importing SVG codes from Illustrator CC
 For the restaurant menu, I needed some neon icons. So I made some with Illustrator and copied the code again. When I loaded this on my HTML page, the SVG was different! The colors are changed. For example: My pizza has two colors: yellow and dark orange. The salami on my pizza supposed to be dark orange, but it's black (looks like it's burned):
+![Schermafbeelding 2020-02-14 om 14 09 08](https://user-images.githubusercontent.com/45489420/74535482-35f07200-4f36-11ea-848f-a9406b0ad700.png)
 
+I ask some help and we found out that if you delete all the `mix-blend-mode`, the salami turns orange again!
+![Schermafbeelding 2020-02-14 om 14 09 55](https://user-images.githubusercontent.com/45489420/74535495-3852cc00-4f36-11ea-8886-5cb5e7ff2219.png)
 
-
-
-
-But when I refresh the page, it becomes black again..
+But when I refresh the page, it becomes black again.. So I decided the delete the `mix-blend-code` again in my code, but nothing happens.
 
 
