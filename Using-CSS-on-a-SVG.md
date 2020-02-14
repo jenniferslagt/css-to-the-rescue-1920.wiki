@@ -1,6 +1,11 @@
 ## A flickering logo of Pop's
 
-First I made an logo in Illustrator of Pop's which I imported as a PNG file. Then I decided to important this as a svg file. I copied the code and this is what I've get:
+First I made an logo in Illustrator of Pop's which I imported as a PNG file. 
+![Schermafbeelding 2020-02-14 om 13 40 53](https://user-images.githubusercontent.com/45489420/74532633-f888e600-4f2f-11ea-98ad-d12a603335b0.png)
 
+Then I decided to important this as a svg file. I copied the code and this is what I've get:
+![Schermafbeelding 2020-02-14 om 13 37 50](https://user-images.githubusercontent.com/45489420/74532620-ee66e780-4f2f-11ea-9747-b4e7de13c9f3.png)
 Well.. That's a lot of code... 
 What if I just write "Pop's Chock'lit Shoppe OPEN 24 HRS" in my HTML file and give this a make over with CSS? 
+
+
