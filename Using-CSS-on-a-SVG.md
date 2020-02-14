@@ -21,3 +21,9 @@ But when I refresh the page, it becomes black again.. So I decided the delete th
  stroke: orange;
 } 
 
+
+
+After all, some code of my SVG are way to long:
+
+
+So I made this shorter by editting my SVG's in illustrator. (Making less paths, circles etc)
