@@ -22,7 +22,7 @@ But when I refresh the page, it becomes black again.. So I decided the delete th
 } 
 
 I asked Vasilis and we finally found a solution:
-**Every SVG has a svg element and a lot of classes. Unfortunately these SVG and class element are not unique.. So actually they have the same classes. Because of this it can be very confusing which class is a part of which SVG. So I had to delete the style element from the code and I have to add the CSS manually (for every unique class).**
+**Every SVG has a svg element and a lot of classes. Unfortunately these SVG and class elements are not unique.. So actually they have the same classes. Because of this it can be very confusing which class is a part of which SVG. So I had to delete the style element from the code and I have to add the CSS manually (for every unique class).**
 
 
 After all, some code of my SVG were way to long (! look at the right side):
