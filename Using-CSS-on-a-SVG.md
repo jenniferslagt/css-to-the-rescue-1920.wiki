@@ -21,9 +21,13 @@ But when I refresh the page, it becomes black again.. So I decided the delete th
  stroke: orange;
 } 
 
+I asked Vasilis and we finally found a solution:
+**Every SVG has a svg element and a lot of classes. Unfortunately these SVG and class element are not unique.. So actually they have the same classes. Because of this it can be very confusing which class is a part of which SVG. So I had to delete the style element from the code and I have to add the CSS manually (for every unique class).**
 
 
-After all, some code of my SVG are way to long:
+After all, some code of my SVG were way to long (! look at the right side):
 
+![Schermafbeelding 2020-02-14 om 15 25 25](https://user-images.githubusercontent.com/45489420/74540673-7c4ace80-4f40-11ea-8368-0d4cf0e4cbf2.png)
+ 
 
 So I made this shorter by editting my SVG's in illustrator. (Making less paths, circles etc)
