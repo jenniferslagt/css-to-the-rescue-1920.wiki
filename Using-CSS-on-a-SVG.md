@@ -15,6 +15,9 @@ For the restaurant menu, I needed some neon icons. So I made some with Illustrat
 I ask some help and we found out that if you delete all the `mix-blend-mode`, the salami turns orange again!
 ![Schermafbeelding 2020-02-14 om 14 09 55](https://user-images.githubusercontent.com/45489420/74535495-3852cc00-4f36-11ea-8886-5cb5e7ff2219.png)
 
-But when I refresh the page, it becomes black again.. So I decided the delete the `mix-blend-code` again in my code, but nothing happens.
+But when I refresh the page, it becomes black again.. So I decided the delete the `mix-blend-code` again in my code, but nothing happens. Then I selected the class of the little circles (class="cls-2") and added a color to the stroke:
 
+.cls-2 {
+ stroke: orange;
+} 
 
