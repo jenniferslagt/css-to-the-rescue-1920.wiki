@@ -4,15 +4,15 @@ A (basic) Decendant Selector will select a element that is underneath another se
 `ul li { margin: 0 0 5px 0; }`
 
 ### A "Child Combinator Selector" 
-A Child Combinator Selector will only select elements that are direct children of an element. So it can only be one level underneath an element. For exameple: 
+A Child Combinator Selector will only select elements that are direct children of an element. So it can only be one level underneath an element. For example:  <br>
 `ul > li { margin: 0 0 5px 0; }`
 
 This can be very useful, because you don't have to worry about the other element which are under the selected child element.
 
 
 ### The "Adjacent Sibling Combinator"
-An Adjacent Sibling Combinator selector allows you to select an (single) element that is directly after another specific element. For example:
-`#title + ul { margin-top: 0; } /* Selects an unordered list that directly follows the element with ID title */`
+An Adjacent Sibling Combinator selector allows you to select an (single) element that is directly after another specific element. For example:<br>
+`#title + ul { margin-top: 0; } /* Selects an unordered list that directly follows the element with ID title */` <br>
 This can be useful to help you styling in a contextual way.
 
 
