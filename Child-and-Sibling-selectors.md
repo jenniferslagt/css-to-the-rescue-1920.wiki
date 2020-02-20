@@ -1,4 +1,4 @@
-### A "Decendant Selector" 
+### The "Decendant Selector" 
 A (basic) Decendant Selector will select a element that is underneath another selector. This element can be three levels within other elements, but I can still be selected. For example, select a list item within a unordered list: 
 
 `ul li { margin: 0 0 5px 0; }`
@@ -7,16 +7,31 @@ A (basic) Decendant Selector will select a element that is underneath another se
 A Child Combinator Selector will only select elements that are direct children of an element. So it can only be one level underneath an element. For exameple: 
 `ul > li { margin: 0 0 5px 0; }`
 
-<b> There are three kinds of selectors: 
+This can be very useful, because you don't have to worry about the other element which are under the selected child element.
+
+
+### The "Adjacent Sibling Combinator"
+An Adjacent Sibling Combinator selector allows you to select an (single) element that is directly after another specific element. For example:
+`#title + ul { margin-top: 0; } /* Selects an unordered list that directly follows the element with ID title */`
+This can be useful to help you styling in a contextual way.
+
+
+### The "General sibling combinator"
+This one looks a lot like the Adjacent Sibling Combinator. The difference is that the selected element doesn't need to be immediately after the first element, but it can appear anywhere after it.
+
+For example: 
+
+`p~p {}` // The `<p>` elements underneath the `<p>` element are selected.
+
+
+<b> So there are three kinds of selectors: 
 the child combinator, the adjacent sibling combinator, and the general sibling combinator. </b>
 
 
-###
 
 
+# How did I use this in my code?
 
-## How did I use this in my code?
 
-
-## Source
+# Source
 [Child and Sibling Selectors | CSS Tricks](https://css-tricks.com/child-and-sibling-selectors/)
