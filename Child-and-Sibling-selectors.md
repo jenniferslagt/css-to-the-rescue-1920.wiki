@@ -35,6 +35,11 @@ the child combinator, the adjacent sibling combinator, and the general sibling c
 # How did I use this in my code?
 First of all, it's a goal to avoid classes. So these selectors are perfect to accomplish this goal. Besides, while using these selectors, it became more clearly which element I am selecting. 
 
+# Examples
+I found some examples on stackoverflow which make it more understandable for me: 
+
+
 
 # Source
 [Child and Sibling Selectors | CSS Tricks](https://css-tricks.com/child-and-sibling-selectors/)
+[Some examples at stackoverflow](https://stackoverflow.com/questions/4502633/how-to-affect-other-elements-when-one-element-is-hovered)
