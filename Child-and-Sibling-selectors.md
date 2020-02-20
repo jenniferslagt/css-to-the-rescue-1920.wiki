@@ -42,5 +42,5 @@ I found some examples on stackoverflow which made it more understandable for me:
 
 
 # Source
-[Child and Sibling Selectors | CSS Tricks](https://css-tricks.com/child-and-sibling-selectors/)
+[Child and Sibling Selectors | CSS Tricks](https://css-tricks.com/child-and-sibling-selectors/) <br>
 [Some examples at stackoverflow](https://stackoverflow.com/questions/4502633/how-to-affect-other-elements-when-one-element-is-hovered)
