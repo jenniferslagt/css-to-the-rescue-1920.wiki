@@ -36,7 +36,7 @@ the child combinator, the adjacent sibling combinator, and the general sibling c
 First of all, it's a goal to avoid classes. So these selectors are perfect to accomplish this goal. Besides, while using these selectors, it became more clearly which element I am selecting. 
 
 # Examples
-I found some examples on stackoverflow which make it more understandable for me: 
+I found some examples on stackoverflow which made it more understandable for me: 
 
 ![Schermafbeelding 2020-02-20 om 19 42 56](https://user-images.githubusercontent.com/45489420/74967436-419dd600-5419-11ea-976a-10fb372d1e2c.png)
 
