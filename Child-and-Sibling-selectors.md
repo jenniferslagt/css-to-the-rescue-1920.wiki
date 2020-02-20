@@ -32,9 +32,8 @@ For example:
 the child combinator, the adjacent sibling combinator, and the general sibling combinator. </b>
 
 
-
-
 # How did I use this in my code?
+First of all, it's a goal to avoid classes. So these selectors are perfect to accomplish this goal. Besides, while using these selectors, it became more clearly which element I am selecting. 
 
 
 # Source
