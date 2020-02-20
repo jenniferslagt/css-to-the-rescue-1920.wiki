@@ -17,6 +17,7 @@ This can be very useful, because you don't have to worry about the other element
 An Adjacent Sibling Combinator selector allows you to select an (single) element that is directly after another specific element. For example:<br>
 
 `#title + ul { margin-top: 0; } /* Selects an unordered list that directly follows the element with ID title */` <br>
+
 This can be useful to help you styling in a contextual way.
 <br>
 
