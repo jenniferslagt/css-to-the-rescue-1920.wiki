@@ -1,4 +1,9 @@
 ## Making a milkshake which is getting empty.
+The result of the milkshake:
+
+
+
+
 
 I made a milkshake which is made of pure CSS. I used only some `div`s to show it on my html page:
 
@@ -22,16 +27,17 @@ This is the code of the milkshake:
   width: 30px;
   height: 55px;
   border: 5px solid #ff0031;
-  border-radius: 0% 0% 40% 40% / 50% 50% 50% 50%;
+  border-radius: 0% 0% 40% 40% / 50% 50% 50% 50%; /* Getting "the" shape of a milkshake*/
   border-top: transparent; 
-  background-image: url("../images/milkshake.png");
+  background-image: url("../images/milkshake.png"); /* The milkshake itself */
   background-repeat: repeat-x;
-  animation: animate infinite;
+  animation: animate infinite; /* An animation called "animate" will be conducted over and over again*/
   animation-duration: 50s;
   z-index: 2;
   filter: drop-shadow(0 0 0.55rem #ff0031);
 }
 ```
+
 
 This is the code of the straw: 
 ```
@@ -56,5 +62,23 @@ This is the code of the straw:
 
 ### Adding an animation
 At last, I added an animation causing it looks like someone is drinking the milkshake. This animation is based on the background image (which I made in Illustrator CC):
+![Schermafbeelding 2020-02-26 om 12 54 36](https://user-images.githubusercontent.com/45489420/75342696-34f50400-5897-11ea-8d1a-7ee2d9ded9f4.png)
 
 First I exported this as an SVG file. But unfortunately this didn't work. I had to export this as an PNG-file so you can import this as a background-image.
+
+I used this code to convert the animation: 
+```
+@keyframes animate {
+    100% {
+        background-position: 1000px 200px;
+    }
+}
+```
+So actually the position of the background changes. Because of the waves I made in the background, it looks like it's getting drinked.
+
+## Source
+I used this youtube video to make this animation. However, I changed the code by using other sources.
+[Fill cup with water - Css Loading Page Animation](https://www.youtube.com/watch?v=fKdsaWrrjNM)
+
+I used this source to make the right shapes for the straw and the milkshake:
+[The Shapes of CSS | CSS-Tricks](https://css-tricks.com/the-shapes-of-css/)
