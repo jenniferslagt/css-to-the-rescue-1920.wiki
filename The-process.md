@@ -16,6 +16,10 @@ I made (literally) a menu for the restaurant with some cool neon icons. I also a
 For example: if you hover on the hamburger a lot of other hamburgers are smashing all over the screen. So if you hover on a element it's affects another element. It sounds easy, but I found out that this is only possible when you have parent and child elements.
 
 ## Thursday 13/2
+My goal for today is to make my application responsive. You can use flexbox or grid. I started with flexbox, because it seems easier. I followed a tutorial to learn more about it. This was actually very simple: everything worked. We also get a presentation which is about the possibilities of CSS. He also talked about flexbod and grid. It seems that you have more possibilities when you use grid. But I decided to still use flexbox, because I wanted to spend my time on something else. Maybe I can use grid another time :) 
+
+## Extra
+I used some time in my vacation to add some extra things.
 I started with adding a cool animation with smoke. The smoke is actually video. So the letters "MENU" appear when the smoke is gone. I used a video on youtube to get this animation. I discovered that there is another way of selecting (child) elements. I will write a page in my wiki about this.
 Besides, I wanted to add the menu items within the <articles> when a user is hovering on the item. To make this, I used CSS. With `text-content:"";` you can add some text. I also learned what `:after` means. This creates a pseudo-element that is the last child of the selected element. I seems that this is often use to add cosmetic content.
 
