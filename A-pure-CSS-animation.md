@@ -2,10 +2,10 @@
 
 I made a milkshake which is made of pure CSS. I used only some `div`s to show it on my html page:
 
-` <div class="total-milkshake"> 
-    <div class="milkshake"></div>
-    <div class="straw"></div>
-  </div>`
+>  <div class="total-milkshake"> 
+>     <div class="milkshake"></div>
+>     <div class="straw"></div>
+>   </div>
 
 Than I selected the div's with the classes. 
 
