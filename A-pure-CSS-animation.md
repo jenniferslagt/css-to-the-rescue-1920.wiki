@@ -1,5 +1,5 @@
 ## Making a milkshake which is getting empty.
-The result of the milkshake:
+The result of the milkshake: <br>
 ![Schermafbeelding 2020-02-26 om 13 17 53](https://user-images.githubusercontent.com/45489420/75344227-7fc44b00-589a-11ea-9cff-822988c546eb.png)
 
 I made a milkshake which is made of pure CSS. I used only some `div`s to show it on my html page:
@@ -58,8 +58,10 @@ This is the code of the straw:
 ```
 
 ### Adding an animation
-At last, I added an animation causing it looks like someone is drinking the milkshake. This animation is based on the background image (which I made in Illustrator CC):
-![Schermafbeelding 2020-02-26 om 12 54 36](https://user-images.githubusercontent.com/45489420/75342696-34f50400-5897-11ea-8d1a-7ee2d9ded9f4.png)
+At last, I added an animation causing it looks like someone is drinking the milkshake. This animation is based on the background image (which I made in Illustrator CC): <br>
+
+![Schermafbeelding 2020-02-26 om 13 19 11](https://user-images.githubusercontent.com/45489420/75344292-a2566400-589a-11ea-87a7-718e74f3b284.png)
+<br>
 
 First I exported this as an SVG file. But unfortunately this didn't work. I had to export this as an PNG-file so you can import this as a background-image.
 
