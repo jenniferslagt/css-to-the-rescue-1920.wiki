@@ -88,6 +88,9 @@ I used this source to make the right shapes for the straw and the milkshake:
 [The Shapes of CSS | CSS-Tricks](https://css-tricks.com/the-shapes-of-css/)
 
 ## 2. The pop's logo
+The result: <br>
+![Schermafbeelding 2020-02-26 om 13 43 15](https://user-images.githubusercontent.com/45489420/75345993-09294c80-589e-11ea-8192-35379b04d5fb.png)
+
 I started with writing the text of the logo in html:
 ```
     <h1>Pop's Chock'Lit Shoppe</h1>
@@ -106,8 +109,8 @@ h1 {
   text-align: center;
   border: 7px solid #ff0031;
   border-radius: 20px;
-  box-shadow: 2px 2px 8px #ff0031;
-  text-shadow: 1px 1px 8px #ff0031;
+  box-shadow: 2px 2px 8px #ff0031; /* Making the neon effect*/
+  text-shadow: 1px 1px 8px #ff0031; /* Making the neon effect*/
   animation: text-flicker 2s linear infinite;
 }
 ```
@@ -124,8 +127,56 @@ h1:after {
   border: 2px solid #ff0031;
   border-right: none;
   border-left: none;
-  box-shadow: 0.5px 0.5px 3px #ff0031;
+  box-shadow: 0.5px 0.5px 3px #ff0031; /* Making the neon effect*/
   display: flex; /* Ensures a line break so the text is below the title */
   justify-content: center;
 }
 ```
+
+This is the animation which happens when a user hovers on the logo
+```
+
+@keyframes text-flicker {
+0% {
+  opacity:0.1;
+  text-shadow: 1px 1px 10px #ff0031;
+}
+2% {
+  opacity:0.1;
+  text-shadow: 0 0 10px #ff0031;
+}
+4% {
+  opacity:0.8;
+  text-shadow: 0 0 10px #ff0031;
+}
+
+19% {
+  opacity:0.8;
+  text-shadow: 0 0 10px #ff0031;
+}
+21% {
+  opacity:0.1;
+  text-shadow: 0 0 10px #ff0031;
+}
+23% {
+  opacity:0.8;
+  text-shadow: 0 0 10px #ff0031;
+}
+
+80% {
+  opacity:0.8;
+  text-shadow: 0 0 10px #ff0031;
+}
+83% {
+  opacity:0.3;
+  text-shadow: 0 0 10px #ff0031;
+}
+87% {
+  opacity:0.8;
+  text-shadow: 0 0 10px #ff0031;
+}
+}
+```
+
+But what happens here?
+The percentages are moments in the animation. When does something happen? The opacity gives the transparancy of the logo. This creates the flickering effect. The text-shadow gives a special effect. It makes it more "real".
