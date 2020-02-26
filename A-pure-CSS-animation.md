@@ -53,3 +53,8 @@ This is the code of the straw:
   z-index: 1; 
   }
 ```
+
+### Adding an animation
+At last, I added an animation causing it looks like someone is drinking the milkshake. This animation is based on the background image (which I made in Illustrator CC):
+
+First I exported this as an SVG file. But unfortunately this didn't work. I had to export this as an PNG-file so you can import this as a background-image.
