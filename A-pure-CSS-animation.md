@@ -93,3 +93,39 @@ I started with writing the text of the logo in html:
     <h1>Pop's Chock'Lit Shoppe</h1>
 ```
 
+This is the CSS code I added:
+```
+h1 {
+  color: #ff0031;
+  background-color: black;
+  font-size: 6vw; /* vw means viewport width */
+  top: 150;
+  margin: 0 20% 5% 20%;
+  width: 50%;
+  padding: 4% ;
+  text-align: center;
+  border: 7px solid #ff0031;
+  border-radius: 20px;
+  box-shadow: 2px 2px 8px #ff0031;
+  text-shadow: 1px 1px 8px #ff0031;
+  animation: text-flicker 2s linear infinite;
+}
+```
+
+```
+
+h1:after {
+  content: "\004F\0050\0045\004E\0020\0032\0034\0020\0048\0052\0053";  /* OPEN 24 HRS (I used CSS entities) */
+  font-size: 1.3vw;
+  margin-top: 30px;
+  margin-left: 35%;
+  padding: 5px;
+  max-width: 30%;
+  border: 2px solid #ff0031;
+  border-right: none;
+  border-left: none;
+  box-shadow: 0.5px 0.5px 3px #ff0031;
+  display: flex; /* Ensures a line break so the text is below the title */
+  justify-content: center;
+}
+```
