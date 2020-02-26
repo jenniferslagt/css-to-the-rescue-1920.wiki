@@ -75,7 +75,7 @@ I used this code to convert the animation:
 ```
 So actually the position of the background changes. Because of the waves I made in the background, it looks like it's getting drinked.
 
-## Source
+## Sources
 I used this youtube video to make this animation. However, I changed the code by using other sources.
 [Fill cup with water - Css Loading Page Animation](https://www.youtube.com/watch?v=fKdsaWrrjNM)
 
