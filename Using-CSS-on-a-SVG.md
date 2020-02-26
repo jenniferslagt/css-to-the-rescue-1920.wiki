@@ -7,7 +7,7 @@ Then I decided to important this as a svg file. I copied the code and this is wh
 ![Schermafbeelding 2020-02-14 om 13 37 50](https://user-images.githubusercontent.com/45489420/74532620-ee66e780-4f2f-11ea-9747-b4e7de13c9f3.png)
 Well.. That's a lot of code... 
 What if I just write "Pop's Chock'lit Shoppe OPEN 24 HRS" in my HTML file and give this a make over with CSS? 
-See the page "Using pure CSS"
+See the page "A pure CSS animation".
 
 ## Importing SVG codes from Illustrator CC
 For the restaurant menu, I needed some neon icons. So I made some with Illustrator and copied the code again. When I loaded this on my HTML page, the SVG was different! The colors are changed. For example: My pizza has two colors: yellow and dark orange. The salami on my pizza supposed to be dark orange, but it's black (looks like it's burned):
