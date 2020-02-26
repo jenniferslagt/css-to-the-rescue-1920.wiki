@@ -11,8 +11,8 @@ I made a milkshake which is made of pure CSS. I used only some `div`s to show it
 Than I selected the div's with the classes. 
 
 This is the code of the milkshake:
-`
-.milkshake {
+
+```.milkshake {
   position: fixed;
   top: 70px;
   left: 4%;
@@ -29,10 +29,10 @@ This is the code of the milkshake:
   z-index: 2;
   filter: drop-shadow(0 0 0.55rem #ff0031);
 }
-`
+```
 
 This is the code of the straw: 
-`.straw {
+```.straw {
   content: " ";
   position: fixed;
   top: 55px;
@@ -48,4 +48,5 @@ This is the code of the straw:
   border-image-outset: -60px;
   transform: rotate(110deg);
   z-index: 1; 
-  }`
+  }
+```
