@@ -31,3 +31,13 @@ After all, some code of my SVG were way to long (! look at the right side):
  
 
 So I made this shorter by editting my SVG's in illustrator. (Making less paths, circles etc)
+
+Now it looks like this:
+
+
+
+Then I 
+
+
+
+
