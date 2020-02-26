@@ -2,7 +2,8 @@
 
 I made a milkshake which is made of pure CSS. I used only some `div`s to show it on my html page:
 
-```<div class="total-milkshake"> 
+```
+  <div class="total-milkshake"> 
     <div class="milkshake"></div>
     <div class="straw"></div>
   </div>
@@ -12,7 +13,8 @@ Than I selected the div's with the classes.
 
 This is the code of the milkshake:
 
-```.milkshake {
+```
+.milkshake {
   position: fixed;
   top: 70px;
   left: 4%;
@@ -32,7 +34,8 @@ This is the code of the milkshake:
 ```
 
 This is the code of the straw: 
-```.straw {
+```
+.straw {
   content: " ";
   position: fixed;
   top: 55px;
