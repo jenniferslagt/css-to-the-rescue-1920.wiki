@@ -1,4 +1,9 @@
-## Making a milkshake which is getting empty.
+# Two pure CSS animations
+I made two pure CSS animations in my app: 
+1. A milkshake which is getting empty.
+2. The pop's logo 
+
+## 1. Making a milkshake which is getting empty.
 The result of the milkshake: <br>
 ![Schermafbeelding 2020-02-26 om 13 17 53](https://user-images.githubusercontent.com/45489420/75344227-7fc44b00-589a-11ea-9cff-822988c546eb.png)
 
@@ -81,3 +86,10 @@ I used this youtube video to make this animation. However, I changed the code by
 
 I used this source to make the right shapes for the straw and the milkshake:
 [The Shapes of CSS | CSS-Tricks](https://css-tricks.com/the-shapes-of-css/)
+
+## 2. The pop's logo
+I started with writing the text of the logo in html:
+```
+    <h1>Pop's Chock'Lit Shoppe</h1>
+```
+
