@@ -21,7 +21,7 @@ My goal for today is to make my application responsive. You can use flexbox or g
 ## Extra
 I used some time in my vacation to add some extra things.
 I started with adding a cool animation with smoke. The smoke is actually video. So the letters "MENU" appear when the smoke is gone. I used a video on youtube to get this animation. I discovered that there is another way of selecting (child) elements. I will write a page in my wiki about this.
-Besides, I wanted to add the menu items within the <articles> when a user is hovering on the item. To make this, I used CSS. With `text-content:"";` you can add some text. I also learned what `:after` means. This creates a pseudo-element that is the last child of the selected element. I seems that this is often use to add cosmetic content.
+Besides, I wanted to add the menu items within the `articles` when a user is hovering on the item. To make this, I used CSS. With `text-content:"";` you can add some text. I also learned what `:after` means. This creates a pseudo-element that is the last child of the selected element. I seems that this is often use to add cosmetic content.
 
 ## Wednesday 26/2 
 I have written a lot of CSS code. Today I explained a lot in my wiki. I added some pages in which I explain the process of different parts. I also improved some details of my app like the background. I added a animation in which I used a video. But unfortunately the video has an background which is black. This kind of ruined the background idea.. So I decided to split the background in two parts: the top is a wall and the bottom is just a black background.
