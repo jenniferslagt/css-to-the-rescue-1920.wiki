@@ -1,9 +1,6 @@
 ## Making a milkshake which is getting empty.
 The result of the milkshake:
-
-
-
-
+![Schermafbeelding 2020-02-26 om 13 17 53](https://user-images.githubusercontent.com/45489420/75344227-7fc44b00-589a-11ea-9cff-822988c546eb.png)
 
 I made a milkshake which is made of pure CSS. I used only some `div`s to show it on my html page:
 
